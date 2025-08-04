@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loops</title>
+</head>
+<body>
+    <script>
+        //Tables by For loop
+        let a = parseInt(prompt("Enter any Number"))
+        let b = 2
+        for(let i =1 ;i <= 10 ; i++){
+            document.write(`${a} x ${i} = ${a*i}<br>`)
+        }
+        document.write(`<hr>`)
+        // Even or Odd Number by While Loop
+        let c = 1
+        while(c <= 10){
+            document.write(`${c}<br>`)
+            c += 2
+        }
+        document.write(`<hr>`)
+        // Even or Odd Number by do While Loop
+        let i = 2
+        do{
+            document.write(`${i}<br>`)
+            i += 2
+        }
+        while(
+            i <= 10
+        )
+        document.write(`<hr>`)
+        // Nested for loop
+        for(let i = 1; i <= 10; i++){
+        for(let s = 1; s <= i; s++){
+            document.write("*")
+        }
+            document.write("<br>")
+        }
+        document.write(`<hr>`)
+        // One color black and other white Nested for loop
+        document.write("<table border ='1'>")
+        for(let i = 1; i <= 5; i ++){
+            document.write("<tr>")
+        for(let s = 1; s <= 5; s ++){
+            let total = s + i
+            if(total % 2 == 0){
+                document.write("<td bgcolor = 'pink' height ='50px' width ='50px'></td>")
+            }
+            else{
+                document.write("<td bgcolor = 'purple' height ='50px' width ='50px'></td>")
+            }
+        }
+            document.write("</tr>")
+        }
+        document.write("</table>")
+        document.write(`<hr>`)
+        // In table numbers for Nested loop 
+        document.write("<table border ='1'>")
+        for(let i = 1; i <= 5; i ++){
+            document.write("<tr>")
+        for(let s = 1; s <= 5; s ++){
+            let total = s + i
+            document.write(`<td>${total}</td>`)
+        }
+            document.write("</tr>")
+        }
+        document.write("</table>")
+        document.write(`<hr>`)
+        // In tables 1 to 10 for Nested loop 
+        document.write("<table border ='1'>")
+        for(let i = 1; i <= 10; i ++){
+            document.write("<tr>")
+        for(let s = 1; s <= 10; s ++){
+            let total = s * i
+            document.write(`<td>${total}</td>`)
+        }
+            document.write("</tr>")
+        }
+        document.write("</table>")
+        document.write(`<hr>`)
+    </script>
+</body>
+</html>

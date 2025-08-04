@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1>javascript loop:- nested loop ,do while loop ,while loop</h1>
+    <script>
+
+        //   Any table write on prompt by loop 
+        let num =parseInt(prompt("Enter any number"))
+        for(var i=1;i<=10;i++){
+            document.write(`${num}  X  ${i}  =  ${num * i}<br>`)
+        }
+        document.write(`<hr>`)
+        // do while loop +=,-=,*=,/= operator
+        // even number
+        // initialization 
+        //    odd number
+        let p = 1;
+        do {
+            document.write(`<h1>${p}</h1>`)
+            p += 2
+        } while
+            // condition
+            (p <= 10)
+            document.write(`<hr>`)
+//         // even number
+        let b = 2;
+        do {
+            document.write(`<h1>${b}</h1>`)
+            b += 2
+        } while
+            // condition
+            (b <= 10)
+            document.write(`<hr>`)
+//         //   prime number   
+        let c = 1;
+        do {
+            document.write(`<h1>${c}</h1>`)
+            c += 2
+        } while
+            // condition
+            (c <= 10)
+document.write(`<hr>`)
+//    // In table numbers for Nested loop 
+        document.write("<table border='2'>")
+        for (let row = 1; row <= 5; row++) {
+            document.write("<tr>")
+        for (let col = 1; col <= 5; col++) {
+             let total = col * row
+            document.write("<td>" + total + "</td>");
+            }
+            document.write("</tr>")
+        // document.write("<br>")
+        }
+        document.write("</table>")
+                document.write(`<hr>`)
+
+//         //  while loop
+    let s=1
+        while(s<=10){
+document.write(s +"<br>")
+s++    
+}
+        document.write(`<hr>`)
+
+// // do while loop benefit of do while loop kai condition false hogi to phir bhi 
+   let f=1
+   do{
+    document.write(f);
+    f++
+   }while (f>=10)
+//     // ye part chale ga
+        document.write(`<hr>`)
+
+
+   let d=1
+   do{
+    document.write(d);
+    d++
+   }while (d<=10)
+           document.write(`<hr>`)
+
+// // nested loop by for loop
+// // black and white box
+document.write("<table border='1'>")
+for( let row = 1;row <= 5;row++){
+    document.write("<tr>")
+        for( let col = 1;col <= 5;col++){
+           let  total = col + row
+           if(total % 2 == 0){
+                document.write("<td bgcolor='black' height ='50px' width='50px'></td>")
+            }  else{
+                document.write("<td bgcolor='white' height ='50px' width='50px'></td>")
+            }
+        }
+        document.write("</tr>")
+}
+        document.write(`<hr>`)
+
+    </script>
+</body>
+
+</html>
